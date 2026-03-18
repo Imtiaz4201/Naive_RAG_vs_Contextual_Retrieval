@@ -1,0 +1,322 @@
+[
+  {
+    "question": "What is vector semantics in NLP?",
+    "ground_truth_answer": "Vector semantics represents the meaning of words as vectors based on their distribution in language usage.",
+    "naive_rag_answer": "Vector semantics is a technique in Natural Language Processing (NLP) that represents words or phrases as vectors in a high-dimensional space, allowing for the capture of semantic relationships and meanings between words. These vectors, known as word embeddings, enable computers to understand word meanings and relationships, facilitating tasks such as text classification, sentiment analysis, and language translation.",
+    "contextual_retrieval_answer": "Vector semantics is a standard model in language processing that uses word embeddings to represent words in a high-dimensional space for calculating word similarity and relatedness.",
+    "naive_sources": [
+      18,
+      1,
+      19
+    ],
+    "contextual_sources": [
+      27,
+      43,
+      77
+    ]
+  },
+  {
+    "question": "What does the linguistic principle of contrast state?",
+    "ground_truth_answer": "It states that a difference in word form implies a difference in meaning.",
+    "naive_rag_answer": "The linguistic principle of contrast states: Difference in form \uf0e0 difference in meaning.",
+    "contextual_retrieval_answer": "The Linguistic Principle of Contrast states: \"Difference in form \uf0e0 difference in meaning.\"",
+    "naive_sources": [
+      8,
+      38,
+      27
+    ],
+    "contextual_sources": [
+      8,
+      89,
+      38
+    ]
+  },
+  {
+    "question": "What is a lemma?",
+    "ground_truth_answer": "A lemma is the canonical form of a word that can have multiple senses.",
+    "naive_rag_answer": "A lemma is the meaning component of a word, which can be polysemous (have multiple senses).",
+    "contextual_retrieval_answer": "A lemma is a word's base form, which can be polysemous (have multiple senses).",
+    "naive_sources": [
+      4,
+      93,
+      84
+    ],
+    "contextual_sources": [
+      4,
+      21,
+      25
+    ]
+  },
+  {
+    "question": "What is a word sense?",
+    "ground_truth_answer": "A word sense is the meaning component or concept associated with a word.",
+    "naive_rag_answer": "A word sense refers to a specific concept or meaning associated with a word.",
+    "contextual_retrieval_answer": "A word sense refers to a concept or meaning associated with a word.",
+    "naive_sources": [
+      5,
+      6,
+      17
+    ],
+    "contextual_sources": [
+      5,
+      17,
+      21
+    ]
+  },
+  {
+    "question": "What is synonymy?",
+    "ground_truth_answer": "Synonymy is the relationship between words that have the same or very similar meanings.",
+    "naive_rag_answer": "Synonymy is a relation between senses where words have the same meaning in some or all contexts.",
+    "contextual_retrieval_answer": "Synonymy refers to the relationship between words that have the same or nearly the same meaning in some or all contexts.",
+    "naive_sources": [
+      6,
+      5,
+      17
+    ],
+    "contextual_sources": [
+      6,
+      9,
+      5
+    ]
+  },
+  {
+    "question": "Why are perfect synonyms rare?",
+    "ground_truth_answer": "Because words often differ in register, politeness, slang usage, or context.",
+    "naive_rag_answer": "According to the context, perfect synonyms are rare because even if many aspects of meaning are identical, they may still differ based on politeness, slang, register, genre, etc.",
+    "contextual_retrieval_answer": "Perfect synonyms are rare due to variations in politeness, slang, register, genre, and other factors.",
+    "naive_sources": [
+      6,
+      9,
+      5
+    ],
+    "contextual_sources": [
+      6,
+      9,
+      56
+    ]
+  },
+  {
+    "question": "What is word relatedness?",
+    "ground_truth_answer": "Word relatedness refers to words that are connected through associations or semantic fields.",
+    "naive_rag_answer": "Word relatedness, also called \"word association,\" is the relation between words that can be related in any way, such as via a semantic frame or field.",
+    "contextual_retrieval_answer": "Word relatedness, also called \"word association\", refers to the connection between words that can be related in any way, such as via a semantic frame or field, but not necessarily similar.",
+    "naive_sources": [
+      12,
+      10,
+      17
+    ],
+    "contextual_sources": [
+      12,
+      38,
+      17
+    ]
+  },
+  {
+    "question": "What is a semantic field?",
+    "ground_truth_answer": "A semantic field is a group of words related to the same conceptual domain.",
+    "naive_rag_answer": "A semantic field is a set of words that cover a particular semantic domain and bear structured relations with each other.",
+    "contextual_retrieval_answer": "A semantic field is a group of words that cover a particular semantic domain and bear structured relations with each other.",
+    "naive_sources": [
+      13,
+      18,
+      1
+    ],
+    "contextual_sources": [
+      13,
+      21,
+      27
+    ]
+  },
+  {
+    "question": "What is antonymy?",
+    "ground_truth_answer": "Antonymy is a relationship where two words have opposite meanings.",
+    "naive_rag_answer": "Antonymy is a relation where senses that are opposites with respect to only one feature of meaning are very similar in other respects.",
+    "contextual_retrieval_answer": "Antonymy is the concept of words that are opposites with respect to only one feature of meaning, often forming binary oppositions or being at opposite ends of a scale.",
+    "naive_sources": [
+      14,
+      17,
+      9
+    ],
+    "contextual_sources": [
+      14,
+      86,
+      36
+    ]
+  },
+  {
+    "question": "What are connotations in word meaning?",
+    "ground_truth_answer": "Connotations are affective or emotional meanings associated with words.",
+    "naive_rag_answer": "Connotations in word meaning refer to the affective or emotional associations that words evoke, which can be positive, negative, or neutral. These associations can influence the overall sentiment or evaluation of a word, often subtly, and can be influenced by the word's neighboring words or grammatical environments.",
+    "contextual_retrieval_answer": "Connotations in word meaning refer to the affective or emotional associations that words have, including positive or negative evaluations, and can be subtle. They can convey a range of emotions such as happiness, sadness, or intensity of emotion.",
+    "naive_sources": [
+      15,
+      25,
+      3
+    ],
+    "contextual_sources": [
+      15,
+      5,
+      26
+    ]
+  },
+  {
+    "question": "What are the three affective dimensions of connotation?",
+    "ground_truth_answer": "Valence, arousal, and dominance.",
+    "naive_rag_answer": "The three affective dimensions of connotation are:\n\n1. Valence: pleasantness\n2. Arousal: intensity of emotion\n3. Dominance: degree of control exerted",
+    "contextual_retrieval_answer": "The three affective dimensions of connotation are:\n\n1. Valence: pleasantness\n2. Arousal: intensity of emotion\n3. Dominance: the degree of control exerted",
+    "naive_sources": [
+      26,
+      16,
+      15
+    ],
+    "contextual_sources": [
+      26,
+      15,
+      16
+    ]
+  },
+  {
+    "question": "What does valence measure?",
+    "ground_truth_answer": "Valence measures the pleasantness of a stimulus.",
+    "naive_rag_answer": "Valence measures the pleasantness of the stimulus.",
+    "contextual_retrieval_answer": "The pleasantness of the stimulus.",
+    "naive_sources": [
+      16,
+      26,
+      47
+    ],
+    "contextual_sources": [
+      16,
+      26,
+      50
+    ]
+  },
+  {
+    "question": "What does arousal measure?",
+    "ground_truth_answer": "Arousal measures the intensity of emotion provoked by a stimulus.",
+    "naive_rag_answer": "Arousal measures the intensity of emotion provoked by the stimulus.",
+    "contextual_retrieval_answer": "The intensity of emotion provoked by the stimulus.",
+    "naive_sources": [
+      16,
+      26,
+      36
+    ],
+    "contextual_sources": [
+      16,
+      26,
+      15
+    ]
+  },
+  {
+    "question": "What does dominance measure?",
+    "ground_truth_answer": "Dominance measures the degree of control exerted by a stimulus.",
+    "naive_rag_answer": "Dominance measures the degree of control exerted by the stimulus.",
+    "contextual_retrieval_answer": "The degree of control exerted by the stimulus.",
+    "naive_sources": [
+      16,
+      7,
+      14
+    ],
+    "contextual_sources": [
+      7,
+      16,
+      92
+    ]
+  },
+  {
+    "question": "What is the distributional hypothesis?",
+    "ground_truth_answer": "It states that words with similar meanings occur in similar contexts.",
+    "naive_rag_answer": "The distributional hypothesis is the idea that the meaning of a word can be defined by its distribution in language use, specifically its neighboring words or grammatical environments.",
+    "contextual_retrieval_answer": "The distributional hypothesis is not explicitly mentioned in the provided context. However, based on the ideas presented, it can be inferred that the distributional hypothesis is related to defining the meaning of a word by its distribution in language use, such as neighboring words or grammatical environments.",
+    "naive_sources": [
+      27,
+      25,
+      28
+    ],
+    "contextual_sources": [
+      25,
+      28,
+      27
+    ]
+  },
+  {
+    "question": "What is a word embedding?",
+    "ground_truth_answer": "A word embedding is a vector representation of a word in a continuous semantic space.",
+    "naive_rag_answer": "A word embedding is a vector representation of a word's meaning, embedded into a space.",
+    "contextual_retrieval_answer": "A word embedding is a vector representing a word in a high-dimensional space, used to capture various linguistic relationships and account for word meaning.",
+    "naive_sources": [
+      18,
+      1,
+      29
+    ],
+    "contextual_sources": [
+      43,
+      79,
+      69
+    ]
+  },
+  {
+    "question": "What is a word-context matrix?",
+    "ground_truth_answer": "A matrix representing how frequently words appear near other words in a corpus.",
+    "naive_rag_answer": "A word-context matrix is a matrix that represents words as row vectors with dimensionality [1 x |V|], where each element corresponds to co-occurrence counts with other words in the vocabulary |V|.",
+    "contextual_retrieval_answer": "A word-context matrix is a |V| x |V| matrix, where |V| is the number of words in the vocabulary. It represents co-occurrence counts between each word and every other word.",
+    "naive_sources": [
+      38,
+      41,
+      40
+    ],
+    "contextual_sources": [
+      41,
+      44,
+      38
+    ]
+  },
+  {
+    "question": "Why are count-based embeddings sparse?",
+    "ground_truth_answer": "Because most word pairs rarely occur together, leaving many zero values.",
+    "naive_rag_answer": "Count-based embeddings are sparse because words are represented by the counts of nearby words, which results in a vector with mostly zeros (except for the positions corresponding to the nearby words).",
+    "contextual_retrieval_answer": "Count-based embeddings are not necessarily sparse. The provided context does not mention the sparsity of count-based embeddings.",
+    "naive_sources": [
+      45,
+      34,
+      31
+    ],
+    "contextual_sources": [
+      55,
+      45,
+      34
+    ]
+  },
+  {
+    "question": "What similarity metric is commonly used in vector semantics?",
+    "ground_truth_answer": "Cosine similarity.",
+    "naive_rag_answer": "Cosine.",
+    "contextual_retrieval_answer": "The dot product and cosine similarity metric are commonly used in vector semantics to calculate word similarity and relatedness.",
+    "naive_sources": [
+      47,
+      53,
+      46
+    ],
+    "contextual_sources": [
+      47,
+      42,
+      51
+    ]
+  },
+  {
+    "question": "What is the idea behind Word2Vec?",
+    "ground_truth_answer": "Word2Vec learns dense word vectors by training a model to predict nearby words in a sentence.",
+    "naive_rag_answer": "The idea behind Word2Vec is to learn vectors that represent words in a way that maximizes the similarity of target word and context word pairs from positive data, while minimizing the similarity of target word and context word pairs from negative data.",
+    "contextual_retrieval_answer": "The idea behind Word2Vec is to represent word meaning in a high-dimensional space and capture various linguistic relationships using word embeddings.",
+    "naive_sources": [
+      74,
+      69,
+      54
+    ],
+    "contextual_sources": [
+      79,
+      69,
+      54
+    ]
+  }
+]
