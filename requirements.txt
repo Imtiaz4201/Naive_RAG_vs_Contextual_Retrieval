@@ -1,0 +1,22 @@
+# core libs used in your script
+numpy
+pandas
+
+# deep learning / embeddings / HF ecosystem
+torch
+transformers
+sentence-transformers
+huggingface_hub
+accelerate
+
+# vector search / FAISS
+faiss-cpu
+# comment faiss-cpu and uncomment faiss-gpu-cu12 if you have cuda-12
+#faiss-gpu-cu12
+
+# others
+spacy
+python-pptx
+rouge-score
+groq
+streamlit
